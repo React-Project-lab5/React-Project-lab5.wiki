@@ -1,4 +1,4 @@
-Welcome to the React-Project **밥조** wiki!
+### Welcome to the React-Project **밥조** wiki!
 
 ##  🥐 구성원
 |김서현|김대웅|변혜빈|빈운기|원다함|
