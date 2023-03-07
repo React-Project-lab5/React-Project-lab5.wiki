@@ -11,7 +11,7 @@
 
 <h1> 💥 Ground Rule </h1>
 <ul>
-<li><a href="#">✅ 커밋 컨벤션</a></li>
+<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/Coding-Convention#">✅ 커밋 컨벤션</a></li>
 <li><a href="#">✅ 코드 컨벤션</a></li>
 <li><a href="#">✅ 브랜치 전략</a></li>
 <li><a href="#">✅ 웹 접근성 체크리스트</a></li>
