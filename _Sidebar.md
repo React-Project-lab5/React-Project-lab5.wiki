@@ -19,7 +19,7 @@
 <ul>
 <li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/Commit-Convention#">✅ 커밋 컨벤션</a></li>
 <li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/Coding-Convention#">✅ 코드 컨벤션</a></li>
-<li><a href="#">✅ 브랜치 전략</a></li>
+<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-(Git-Flow)">✅ 브랜치 전략</a></li>
 <li><a href="#">✅ 웹 접근성 체크리스트</a></li>
 </ul>
 
