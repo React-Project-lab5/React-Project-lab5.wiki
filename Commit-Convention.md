@@ -1,130 +1,84 @@
-## <React 코드컨벤션>
+<h1>💬커밋 컨벤션 (Commit Convention)</h1>
 
-1. space 2칸 = 1탭 = tabsize
-2. 작은따옴표 (’)로 사용 통일
-3. Component 파일명 = 파스칼케이스(**PascalCase**)
 
-    
-    ```jsx
-    Header.js
-    Banner.js
-    BlogList.js
-    ```
-    
-4. Non-component 파일명, 속성명, 변수명, 컴포넌트 내 함수명 = 카멜케이스(**camelCase**)
-5. 컴포넌트 **내** 함수는 모두 화살표 함수로 선언함. 
-    
-    ```jsx
-    //Non-component 파일명
-    fetchApi.js
-    useMakeProducts.js
-    utils.js
-    
-    //속성명
-    className
-    onClick
-    
-    //변수명
-    let variableBoolean = true;
-    
-    //컴포넌트 내 함수 (카멜케이스, 화살표함수 사용)
-    const handleDeleteFile = () => {
-    }
-    ```
-    
-6. 함수이름은 [동사+명사] 의 형태로 나타내기.
-    
-    ```jsx
-    //예시
-    
-    hasNotLoginUserData()
-    getUserData()
-    setUserDate()
-    hasNumber()
-    isNumber()
-    ```
-    
-7. test파일명은 대상 파일명과 동일하게 작성
-8. CSS 파일명은 컴포넌트 이름과 동일하게 작성
-9. 컴포넌트가 여러파일(css, test)을 필요한 경우, 하나의 폴더 안에 위치시키기.
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/306b571c-5475-4ac2-a6f3-957dac49b161/Untitled.png)
-    
-10. var은 사용 금지
-11. inline CSS 사용 금지
-12. js와 jsx 확장자 명확히 구분하기
-13. 설명이 필요한 기능들에 주석 작성하고 기능구현 완료시 **“주석 삭제하기”**
-    
-    ```jsx
-    **// 기본 주석** - 자유롭게 작성
-    
-    **// ?** 의견을 묻는 주석 예시입니다.
-     → 의견을 구해야하거나, 피드백을 구하려할때 사용해주세요
-    
-    **// !** 주의해주세요
-    → 신경쓸 부분이나 중요한 이야기가 있을 때 사용해주세요
-    
-    ** 모든 주석은 **기능 구현 중**일때에만 작성, 전달 => **기능 구현 완료시** **주석 무조건 삭제**
-    ```
-    
-14. **함수**는 단일행동을 추상화 해야함 ⇒ **최대한 컴포넌트화 시키기**
-(재사용성과 쉬운 테스트를 위해 함수를 쪼개자)
-15. **Tab depth는 4로 제한** (이 이상으로 depth가 깊어지면 함수를 통해 나누기)
-    
-    ```jsx
-    function func () {
-      //tab1
-      if() {
-        //tab2
-        array.reduce((pre, cur) => {
-          //tab3
-          if(cur == status) {
-            //tab4
-           }
-         }
-       }
-     }
-    ```
-    
-16. else if 는 최대한 줄이기
-17. 4개 이상 연결된 삼항 연산자 사용은 지양하기
-18. async, await를 기본적으로 사용.  프로미스를 사용해야한다면 주석에 남기기.
-19. 함수 파라미터 개수는 3개까지로 제한
-20. 함수 파라미터에 props인자로 받는 경우 → 객체를 구조분해 할당하여 작성하기
-    
-    ```jsx
-     // 규칙 준수한 경우
-     function Counter({ key, id, value }){
-    }
-    
-     // 규칙 준수하지 않은 경우
-     function Counter(props){
-    }
-     
-    ```
-    
+Head |   | Body |   | Footer |  
+-- | -- | -- | -- | -- | --
+[type] | 공백 | Description | 공백 | #Related Issue |  
+[feat] | 공백 | A기능 추가 | 공백 | #10 |  
 
-## <TypeScript 코드컨벤션>
 
-1. any는 사용 금지 → TS를 사용하는 의미를 잃음
-2. unknown은 어쩔수 없는 상황 발생시 사용
-3. 함수의 타입은 **type** alias 사용
-    
-    ```jsx
-    type TCounterContext = {
-      value: number;
-    }
-    
-    const CounterContextProvider:FC<ICounterContext> = ({value, children}) => {
-      const [number, setNumber] = useState(value);
-    
-      return (
-        <CounterContext.Provider value={context}>
-          {children}
-        </CounterContext.Provider>
-      )
-    }
-    ```
-    
-4. type의 이름은 T로 시작
-interface의 이름은 I로 시작
+<p>→ 결과 :  <strong>[feat] A기능 추가 #10</strong></p>
+<ul>
+<li>단위별로 커밋하기</li>
+</ul>
+<p>ex) [feat] 로그인 버튼 추가</p>
+<p><strong>[type] 종류</strong></p>
+<ul>
+<li><code>feat</code> : 새로운 기능 추가</li>
+<li><code>fix</code> : 버그 및 코드내용 충돌 수정</li>
+<li><code>test</code> : 테스트 코드 작성 및 수정</li>
+<li><code>style</code> : 컴포넌트 스타일 및 테마 변경 등의 수정 사항</li>
+<li><code>chore</code> : 화면 및 로직의 변화가 없는 작업, 이미지파일 수정(ex: 파일 구조 변경, 리팩토링)</li>
+<li><code>setting</code> : Eslint, dependency, config 파일 등의 수정 사항</li>
+<li><code>docs</code> : README 파일 수정</li>
+<li><code>merge</code> : push 전 pull 받은 내용 merge 작업 및 로컬 내부에서 브랜치별 merging</li>
+</ul>
+<p><strong>Description</strong></p>
+<ul>
+<li>커밋 메시지가 너무 길지 않아야합니다.</li>
+<li>짧고 직관적이되, 나머지 사항은 슬랙 또는 깃 이슈를 이용합시다.</li>
+</ul>
+<p><strong>#Releated Issue</strong></p>
+<ul>
+<li>관련된 깃 이슈 넘버를 표시합니다.</li>
+<li>중복 선택 가능합니다 (#20, #10 …)</li>
+<li>라벨링…(추후 추가)</li>
+</ul>
+<p><strong>참고 링크</strong></p>
+<p><a href="https://velog.io/@junh0328/%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%9D%B4%EC%8A%88-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0">왜 나만 몰라? - 협업을 위한 깃허브 이슈 작성하기</a></p>
+<p><a href="https://hyeonic.tistory.com/181">[git, github] git issue 생성 및 작성 방법 (1)</a></p>
+<p><a href="https://hbase.tistory.com/211">[Git] Github 이슈, 라벨, 마일스톤 기능 및 사용법</a></p>
+<p><strong>참고 링크</strong></p>
+# 💬커밋 컨벤션 (Commit Convention)
+
+| Head |  | Body |  | Footer |  |
+| --- | --- | --- | --- | --- | --- |
+| [type] | 공백 |  Description | 공백 | #Related Issue |  |
+|  [feat] | 공백 |  A기능 추가 | 공백 | #10 |  |
+
+→ 결과 :  **[feat] A기능 추가 #10**
+
+* 단위별로 커밋하기
+
+ex) [feat] 로그인 버튼 추가
+
+**[type] 종류**
+
+- `feat` : 새로운 기능 추가
+- `fix` : 버그 및 코드내용 충돌 수정
+- `test` : 테스트 코드 작성 및 수정
+- `style` : 컴포넌트 스타일 및 테마 변경 등의 수정 사항
+- `chore` : 화면 및 로직의 변화가 없는 작업, 이미지파일 수정(ex: 파일 구조 변경, 리팩토링)
+- `setting` : Eslint, dependency, config 파일 등의 수정 사항
+- `docs` : README 파일 수정
+- `merge` : push 전 pull 받은 내용 merge 작업 및 로컬 내부에서 브랜치별 merging
+
+ **Description**
+
+- 커밋 메시지가 너무 길지 않아야합니다.
+- 짧고 직관적이되, 나머지 사항은 슬랙 또는 깃 이슈를 이용합시다.
+
+**#Releated Issue**
+
+- 관련된 깃 이슈 넘버를 표시합니다.
+- 중복 선택 가능합니다 (#20, #10 …)
+- 라벨링…(추후 추가)
+
+**참고 링크**
+
+[[왜 나만 몰라? - 협업을 위한 깃허브 이슈 작성하기](https://velog.io/@junh0328/%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%9D%B4%EC%8A%88-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)](https://velog.io/@junh0328/%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%9D%B4%EC%8A%88-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+
+[[[git, github] git issue 생성 및 작성 방법 (1)](https://hyeonic.tistory.com/181)](https://hyeonic.tistory.com/181)
+
+[[[Git] Github 이슈, 라벨, 마일스톤 기능 및 사용법](https://hbase.tistory.com/211)](https://hbase.tistory.com/211)
+
