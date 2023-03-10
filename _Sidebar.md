@@ -4,7 +4,7 @@
 <details> 
 <summary> 🧑🏻‍💻 Daily Scrum  </summary>
 <ul>
-<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/2023.03.09.%EB%AA%A9-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">2023.03.10.금</a></li>
+<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/2023.03.10-%EA%B8%88-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023.03.10.금</a></li>
 </ul>
 </details>
 <details> 
