@@ -22,7 +22,7 @@
 <details> 
 <summary> 👩🏻‍💻 weekly Scrum  </summary>
 <ul>
-<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/2023.03.14-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">03.09.목 ~ 03.14.화</a></li>
+<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%ED%9A%8C%EA%B3%A0">03.09.목 ~ 03.14.화</a></li>
 </ul>
 </details>
 
