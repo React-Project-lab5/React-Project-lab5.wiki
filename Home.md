@@ -6,7 +6,7 @@
 |<a href="https://github.com/seoohyeon"><img src="https://avatars.githubusercontent.com/u/38703262?v=4" width="150"/></a>|<a href="https://github.com/CALKO9611"><img src="https://avatars.githubusercontent.com/u/89835647?v=4" width="150"/></a>|<a href="https://github.com/HYBEN09"><img src="https://avatars.githubusercontent.com/u/104710243?v=4" width="150"/></a>|<a href="https://github.com/binwoonki"><img src="https://avatars.githubusercontent.com/u/119389337?v=4" width="150"/></a>|<a href="https://github.com/DahamWeon"><img src="https://avatars.githubusercontent.com/u/78182200?v=4" width="150"/></a>
 
 ## 🍞 프로젝트 기간
-2023.3.10 ~ 2023.03.28
+2023.03.09 ~ 2023.03.29
 
 ## 📑 데일리 스크럼
 
@@ -25,6 +25,6 @@
 
 | 스프린트 1 | 스프린트 2 | 스프린트 3 |
 |:---:|:---:|:---:|
-| [3월 9일 ~ 3월 14일](https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-1) | 3월 15일 ~ 3월 20일 | 3월 21일 ~ 3월 27일 |
+| [3월 9일 ~ 3월 15일](https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-1) | 3월 15일 ~ 3월 22일 | 3월 21일 ~ 3월 29일 |
 
 
