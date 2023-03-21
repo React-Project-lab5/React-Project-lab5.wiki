@@ -25,6 +25,6 @@
 
 | 스프린트 1 | 스프린트 2 | 스프린트 3 |
 |:---:|:---:|:---:|
-| [3월 9일 ~ 3월 14일](https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-1) | 3월 15일 ~ 3월 20일 | 3월 21일 ~ 3월 26일 |
+| [3월 9일 ~ 3월 14일](https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-1) | 3월 15일 ~ 3월 21일 | 3월 22일 ~ 3월 28일 |
 
 
