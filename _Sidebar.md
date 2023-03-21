@@ -3,6 +3,7 @@
 <h1> ⭐️ Project </h1>
 <ul>
 <li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84-&-%EA%B8%B0%ED%9A%8D">project 설계 & 기획</a></li>
+<li><a href="https://www.notion.so/LAB5-React-0c3615d1991544c1bfb3f3c45fff5e88">Notion</a></li>
 </ul>
 
 <h1> 🗓️ Agile Process </h1>
