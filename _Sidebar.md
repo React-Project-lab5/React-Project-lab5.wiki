@@ -23,7 +23,7 @@
 
 <li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/2023.03.17-(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023.03.17.금</a></li>
 
-<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/2023.03.20-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(%EC%9B%94)">2023.03.20.월</a></li>
+<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/2023.03.20-(%EC%9B%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023.03.20.월</a></li>
 
 <li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/2023.03.21-(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2023.03.21.화</a></li>
 
