@@ -46,7 +46,7 @@
 <ul>
 <li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%ED%9A%8C%EA%B3%A0">03.09 목 ~ 03.14 화</a></li>
 <li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2-%ED%9A%8C%EA%B3%A0">03.15 수 ~ 03.21 화</a></li>
-<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2-%ED%9A%8C%EA%B3%A0">03.22 수 ~ 03.28 화</a></li>
+<li><a href="https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3-%ED%9A%8C%EA%B3%A0">03.22 수 ~ 03.28 화</a></li>
 </ul>
 </details>
 
