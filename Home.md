@@ -1,4 +1,4 @@
-### ![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=밥조%20&fontSize=90)
+# Team. 밥조 WIKI
 ##  🥐 구성원
 |김서현|김대웅|변혜빈|빈운기|원다함|
 |------|---|---|---|---|
