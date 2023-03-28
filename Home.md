@@ -26,4 +26,23 @@
 |:---:|:---:|:---:|
 | [3월 9일 ~ 3월 14일](https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-1) | [3월 15일 ~ 3월 21일](https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2-%ED%9A%8C%EA%B3%A0) | [3월 22일 ~ 3월 28일](https://github.com/React-Project-lab5/React-Project-lab5/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3-%ED%9A%8C%EA%B3%A0) |
 
+## 🛠️ 기술 스택
+
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+
+<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+<br/>
+
+<img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+
+<img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white">
+
+<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
+
+<img src="https://img.shields.io/badge/firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white">
+<br/>
+
+<img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
+
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
 
